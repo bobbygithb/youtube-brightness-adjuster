@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brightness Controller</title>
+  <style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    padding: 15px;
+    width: 240px;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    border-radius: 12px;
+  }
+
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+
+  .logo {
+    width: 26px;
+    height: 26px;
+    filter: brightness(0) invert(1); /* makes icon white */
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .slider-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  input[type="range"] {
+    flex: 1;
+    accent-color: #ffd369; /* slider color */
+  }
+
+  .percent {
+    font-size: 14px;
+    min-width: 40px;
+    text-align: right;
+    font-weight: 500;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+    background-color: #ffd369;
+    color: #1e3c72;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+
+  button:hover {
+    background-color: #ffb703;
+  }
+</style>
+  
+</head>
+<body>
+
+  
+  <div class="header">
+    <img src="icons/sun.png" class="logo">
+    <h3>Brightness</h3>
+  </div>
+
+
+  <div class="slider-row">
+    <input type="range" id="brightness" min="50" max="150" value="100">
+    <span class="percent" id="valueText">100%</span>
+  </div>
+
+  <button id="reset">Reset</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
